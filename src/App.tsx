@@ -81,7 +81,7 @@ export function App() {
 
   return (
     <div 
-      className="min-h-screen w-full flex flex-col justify-center items-center p-3 sm:p-6 transition-colors duration-500 overflow-x-hidden select-none font-mono text-white"
+      className="min-h-dvh w-full flex flex-col justify-start sm:justify-center items-center p-2 sm:p-6 pt-4 sm:pt-6 transition-colors duration-500 overflow-x-hidden select-none font-mono text-white"
       style={{ backgroundColor: currentTheme.uiBg }}
     >
       <div className="w-full max-w-[660px] mx-auto relative flex flex-col">

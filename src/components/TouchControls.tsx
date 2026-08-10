@@ -67,7 +67,7 @@ export const TouchControls: React.FC<TouchControlsProps> = ({
       </div>
 
       {showButtons && (
-        <div className="mt-6 grid grid-cols-3 gap-2 w-48 h-48 select-none md:hidden">
+        <div className="mt-3 sm:mt-6 grid grid-cols-3 gap-1.5 sm:gap-2 w-40 h-40 sm:w-48 sm:h-48 select-none md:hidden">
           <div />
           <button
             type="button"

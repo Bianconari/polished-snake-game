@@ -267,7 +267,7 @@ export const GameCanvas: React.FC<GameCanvasProps> = ({
   }, [gridCols, gridRows, settings.theme, isGhostMode, isSpeedBoost, snakeRef, foodRef, obstaclesRef, particlesRef, floatingTextsRef, screenShakeRef, directionRef]);
 
   return (
-    <div className="relative w-full aspect-square max-w-[620px] max-h-[620px] mx-auto rounded-xl overflow-hidden shadow-[0_0_40px_rgba(0,240,255,0.15)] border-2 transition-colors duration-300"
+    <div className="relative aspect-square w-[min(620px,92vw,62dvh)] mx-auto rounded-xl overflow-hidden shadow-[0_0_40px_rgba(0,240,255,0.15)] border-2 transition-colors duration-300"
       style={{ borderColor: THEMES[settings.theme].border }}>
       <canvas
         ref={canvasRef}
